@@ -1,0 +1,27 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+
+# Project datasets and split files
+hmof_cif
+hmof_json
+hmof_point_clouds
+hmof_voxels
+hmof_data.csv
+tobacco_cif
+tobacco_json
+tobacco_point_clouds
+tobacco_voxels
+tobacco_data.csv
+train.json
+validation.json
+test.json
+
+# Generated pipeline outputs
+outputs/
